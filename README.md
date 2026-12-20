@@ -1,6 +1,6 @@
 # SEO Agent Workflow (demo with a fictional brand)
 
-A human-in-the-loop workflow that uses Claude skills, Search Console, GA4, Google Tag Manager and Semrush to run an SEO blog: weekly topic menu, outline approval, drafting, pre-publish checks, one weekly action plan, and monitoring.
+A human-in-the-loop workflow that uses Claude skills, Search Console, GA4 and Semrush to run an SEO blog: weekly topic menu, outline approval, drafting, pre-publish checks, one weekly action plan, and monitoring. I also set up GA4 event tracking with Google Tag Manager. That work is separate from this repo.
 
 > **Important note.** I built the real version of this workflow for a fintech employer. It uses private product facts, compliance rules, competitor research and live analytics, so **it is not published here**. This repo shows the same structure using a **fictional fintech brand and made-up data only**.
 
