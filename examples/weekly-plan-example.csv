@@ -1,0 +1,4 @@
+ID,Priority,Owner,Task,Page,Issue,Evidence,Done by,Status
+M-01,1,Agent,Rewrite title and add FAQ,/blog/virtual-card-guide,Ranks position 9 with low CTR,Example: 4200 impressions and 1.1% CTR over 28 days (fictional),Agent,To do
+M-02,2,Marketer,Approve outline for new post,/blog/receive-payments,Needs human approval,n/a,Marketer,To do
+E-01,1,Engineering,Add canonical tag to blog template,All blog pages,Canonical missing on 40 pages (fictional),Example crawl,Engineering,To do
