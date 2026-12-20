@@ -1,0 +1,20 @@
+name: SEO checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  prepublish-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pre-publish check on every post in content/
+        run: python3 scripts/prepublish_check.py content/*.md
+      - name: Sample size script runs
+        run: python3 scripts/sample_size.py --baseline 0.02 --mde 0.20 --daily-visitors 1500
+      - name: Striking distance script runs
+        run: python3 scripts/striking_distance.py examples/gsc-export-example.csv --exclude "brandname" --min-impressions 100
