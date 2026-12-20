@@ -2,7 +2,7 @@
 
 A human-in-the-loop workflow that uses Claude skills, Search Console, GA4 and Semrush to run an SEO blog: weekly topic menu, outline approval, drafting, pre-publish checks, one weekly action plan, and monitoring.
 
-> **Important note.** I built the real version of this workflow for a fintech employer. It uses private product facts, compliance rules, competitor research and live analytics, so **it is not published here**. This repo shows the same structure using a **fictional fintech brand and made-up data only**. I walk through the real version live in interviews, with permission.
+> **Important note.** I built the real version of this workflow for a fintech employer. It uses private product facts, compliance rules, competitor research and live analytics, so **it is not published here**. This repo shows the same structure using a **fictional fintech brand and made-up data only**.
 
 ## The idea in one picture
 
