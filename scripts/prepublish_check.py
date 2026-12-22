@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-BANNED = ["cheapest", "best ", "guaranteed", "risk-free"]
+BANNED = ["cheapest", "best", "guaranteed", "risk-free"]
 EM_DASH = "\u2014"
 
 
@@ -55,7 +55,7 @@ def check(path: Path):
         fails.append("contains an em dash")
     low = (t + " " + d + " " + body).lower()
     for w in BANNED:
-        if w in low:
+       if re.search(r"\b" + re.escape(w) + r"\b", low):
             fails.append(f"banned claim word: '{w.strip()}'")
     if "[needs fact]" in low:
         fails.append("unresolved [NEEDS FACT] marker")
